@@ -1,6 +1,6 @@
 {
  "matches": {
-  "asOf": "2026-12-12T20:43:02.788Z",
+  "asOf": "2026-12-20T10:48:39.038Z",
   "season": 2026,
   "matches": [
    {
@@ -350,7 +350,7 @@
    },
    {
     "utcDate": "2026-12-19T15:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "competition": {
      "code": "PL",
@@ -366,8 +366,8 @@
     },
     "score": {
      "fullTime": {
-      "home": null,
-      "away": null
+      "home": 3,
+      "away": 0
      }
     }
    },
@@ -881,22 +881,22 @@
   "prevResults": []
  },
  "standings": {
-  "asOf": "2026-12-14T22:36:24.308Z",
+  "asOf": "2026-12-20T10:48:39.038Z",
   "comp": "PL",
   "season": {
    "startDate": "2026-08-21"
   },
   "row": {
-   "position": 7,
-   "playedGames": 15,
+   "position": 5,
+   "playedGames": 16,
    "form": null,
-   "won": 6,
+   "won": 7,
    "draw": 6,
    "lost": 3,
-   "points": 24,
-   "goalsFor": 19,
+   "points": 27,
+   "goalsFor": 22,
    "goalsAgainst": 12,
-   "goalDifference": 7
+   "goalDifference": 10
   }
  },
  "squad": {
