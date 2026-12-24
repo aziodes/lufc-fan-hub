@@ -1,6 +1,6 @@
 {
  "matches": {
-  "asOf": "2026-12-20T10:48:39.038Z",
+  "asOf": "2026-12-24T12:25:49.606Z",
   "season": 2026,
   "matches": [
    {
@@ -533,7 +533,7 @@
     }
    },
    {
-    "utcDate": "2027-02-06T15:00:00Z",
+    "utcDate": "2027-02-05T20:00:00Z",
     "status": "TIMED",
     "matchday": 24,
     "competition": {
@@ -556,7 +556,7 @@
     }
    },
    {
-    "utcDate": "2027-02-10T20:00:00Z",
+    "utcDate": "2027-02-10T19:30:00Z",
     "status": "TIMED",
     "matchday": 25,
     "competition": {
@@ -602,7 +602,7 @@
     }
    },
    {
-    "utcDate": "2027-02-27T15:00:00Z",
+    "utcDate": "2027-02-26T20:00:00Z",
     "status": "TIMED",
     "matchday": 27,
     "competition": {
